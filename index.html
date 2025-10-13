@@ -1,18 +1,16 @@
-<!-- index.html --> <!-- http://localhost/pwasd25/pwa2/index.html -->
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📱</text></svg>">
+    <title>Document</title>
     <link rel="manifest" href="manifest.json">
-    <title>PWA 18 SEP 2025</title>
 </head>
-
 <body>
     <h1>Hola</h1>
     <img src="hola.jpg" />
-    <div id="contenido">
-    </div>
+    <div id="contenido"></div>
     <div>
         <a href="javascript:void(0)" onclick="exhibirlineas()">Exhibir lineas</a> <br />
         <canvas id="lienzo" width="400" height="300" style="border:1px solid #000000;">
@@ -20,21 +18,6 @@
     </div>
     <script async src="lib1.js"></script>
     <script async src="lib2.js"></script>
-    <script>
-        if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('sw.js')
-                .then(
-                    function (registro) {
-                        console.log('Registro del SW satisfactorio con ámbito: ',
-                            registro.scope);
-                    }
-                ).catch(
-                    function (err) {
-                        console.log('El registro del SW falló: ', err);
-                    }
-                );
-        }
-    </script>
 </body>
-
 </html>
+
